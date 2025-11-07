@@ -1,0 +1,17 @@
+# VS / .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.tmp
+*.log
+# Paquetes y caches
+**/packages/
+*.cache
+# Publicaciones locales
+publish/
+# Archivos generados por herramientas
+*.ide
+*.db
+*.sqlite
